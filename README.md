@@ -31,4 +31,4 @@ Busco uma oportunidade como Analista de Suporte Jr., onde possa unir minha sóli
 
 ## Contato
 
-[LinkedIn](https://linkedin.com/in/beatrizgdcevaio) · beatrizgdcevaio@gmail.com
+[LinkedIn](https://www.linkedin.com/in/mateus-oliveirasts/) · mateus.etech@gmail.com
